@@ -1,11 +1,11 @@
 {
-  "version": "1.1.5",
-  "build": 6,
+  "version": "1.1.6",
+  "build": 7,
   "engine_version": "4.7.2",
   "mandatory": true,
-  "notes": "İki kişilik canlı Satranç Masası eklendi",
+  "notes": "Satranç ortalandı, maç bekleme/eşleşme, beraberlik ve terk et eklendi",
   "pck_url": "https://raw.githubusercontent.com/katilas/yks-calisma-cayiri/main/updates/YKS_Calisma_Cayiri.pck",
-  "pck_sha256": "76ba11f2f67b4ffa67bf2d358660861528f7dcd2623c447e900dda28408971aa",
-  "pck_size": 2324852,
+  "pck_sha256": "10fa30b011a82ac2acc4ad45abf34ed82ae076a262feb97c7a04229eb6080155",
+  "pck_size": 2332996,
   "zip_url": "https://github.com/katilas/yks-calisma-cayiri/raw/main/Windows_Indir/YKS_Calisma_Cayiri_Windows.zip"
 }
