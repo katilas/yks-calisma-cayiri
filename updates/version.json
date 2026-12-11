@@ -1,11 +1,11 @@
 {
-  "version": "1.1.4",
-  "build": 5,
+  "version": "1.1.5",
+  "build": 6,
   "engine_version": "4.7.2",
   "mandatory": true,
-  "notes": "Bulut köprüsü URL ve oda şifresi güncellendi",
+  "notes": "İki kişilik canlı Satranç Masası eklendi",
   "pck_url": "https://raw.githubusercontent.com/katilas/yks-calisma-cayiri/main/updates/YKS_Calisma_Cayiri.pck",
-  "pck_sha256": "8b22f675ffe8a6326c25629078f4a884808f6f48543b06be1ef3acdcf8991b65",
-  "pck_size": 2293896,
+  "pck_sha256": "76ba11f2f67b4ffa67bf2d358660861528f7dcd2623c447e900dda28408971aa",
+  "pck_size": 2324852,
   "zip_url": "https://github.com/katilas/yks-calisma-cayiri/raw/main/Windows_Indir/YKS_Calisma_Cayiri_Windows.zip"
 }
