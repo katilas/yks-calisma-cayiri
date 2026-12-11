@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "build": 2,
+  "version": "1.1.2",
+  "build": 3,
   "engine_version": "4.7.2",
   "mandatory": true,
-  "notes": "Growtopia tarzı parşömen sohbet balonları eklendi, otomatik üst yazılar kaldırıldı.",
+  "notes": "VPN ve IP gerektirmeyen Anlık Online (WebSocket) eklendi: gecikmesiz canlı yürüme ve anında sohbet.",
   "pck_url": "https://raw.githubusercontent.com/katilas/yks-calisma-cayiri/main/updates/YKS_Calisma_Cayiri.pck",
-  "pck_sha256": "202ee858442f6633965c6b444a8f2aa546e047958e459156cdcc0b48e3c89e08",
-  "pck_size": 2276316,
+  "pck_sha256": "4168c5abf6a9cd0e48049daa94c75731c24ebd77b3fa1320326f3c7247215970",
+  "pck_size": 2287144,
   "zip_url": "https://github.com/katilas/yks-calisma-cayiri/raw/main/Windows_Indir/YKS_Calisma_Cayiri_Windows.zip"
 }
