@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0",
+  "build": 1,
+  "engine_version": "4.7.2",
+  "mandatory": true,
+  "notes": "Zorunlu tek tık otomatik güncelleme sistemi eklendi.",
+  "pck_url": "https://raw.githubusercontent.com/katilas/yks-calisma-cayiri/main/updates/YKS_Calisma_Cayiri.pck",
+  "pck_sha256": "9054c7630bc16b4d2a3e1167abea541c04352bf7ca6adf0a7ea7884a12f8e285",
+  "pck_size": 2269412,
+  "zip_url": "https://github.com/katilas/yks-calisma-cayiri/raw/main/Windows_Indir/YKS_Calisma_Cayiri_Windows.zip"
+}
