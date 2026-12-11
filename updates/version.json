@@ -1,11 +1,11 @@
 {
-  "version": "1.1.2",
-  "build": 3,
+  "version": "1.1.3",
+  "build": 4,
   "engine_version": "4.7.2",
   "mandatory": true,
-  "notes": "VPN ve IP gerektirmeyen Anlık Online (WebSocket) eklendi: gecikmesiz canlı yürüme ve anında sohbet.",
+  "notes": "Pomodoro mini kartındaki saat ve durum yazısı ortalandı.",
   "pck_url": "https://raw.githubusercontent.com/katilas/yks-calisma-cayiri/main/updates/YKS_Calisma_Cayiri.pck",
-  "pck_sha256": "4168c5abf6a9cd0e48049daa94c75731c24ebd77b3fa1320326f3c7247215970",
-  "pck_size": 2287144,
+  "pck_sha256": "ca6f86ae3650b8f20d37a7af8f04dce17a7348987882f26026d5545a66c70a68",
+  "pck_size": 2287096,
   "zip_url": "https://github.com/katilas/yks-calisma-cayiri/raw/main/Windows_Indir/YKS_Calisma_Cayiri_Windows.zip"
 }
